@@ -1,0 +1,11 @@
+{
+  "@context": { "@vocab": "https://schema.org/" },
+  "json":"https://raw.githubusercontent.com/lafefspietz/hyperchip/refs/heads/main/hyperchip.json",
+  "svg":"https://raw.githubusercontent.com/lafefspietz/hyperchip/refs/heads/main/hyperchip.svg",
+  "gds":"https://raw.githubusercontent.com/lafefspietz/hyperchip/refs/heads/main/hyperchip.gds",
+  "py":"https://raw.githubusercontent.com/lafefspietz/hyperchip/refs/heads/main/hyperchip.py",
+  "doi": "10.5281/zenodo.25580876",
+  "doi_url":"https://doi.org/10.5281/zenodo.25580876",
+  "repository_url":"https://github.com/lafefspietz/hyperchip",
+  "python_stack":["gdsfactory","segno","numpy"]
+}
