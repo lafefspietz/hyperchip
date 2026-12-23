@@ -1,4 +1,4 @@
-# [hyperchip](https://github.com/lafelabs/hyperchip)
+# [hyperchip](https://github.com/lafefspietz/hyperchip)
 
 ![hyperchip.svg](hyperchip.svg)
 
@@ -10,3 +10,5 @@ Microchips as hypertext
 - [hyperchip.gds](hyperchip.gds)
 - [hyperchip.png](hyperchip.png)
 - [hyperchip.svg](hyperchip.svg)
+- [hyperchip.yaml](hyperchip.yaml)
+- [build_gds.py](build_gds.py)
