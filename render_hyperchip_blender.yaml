@@ -1,0 +1,134 @@
+chips:
+  - name: hyperchip_5x5
+    input_substrate_stl: chip_3d_hyperchip/substrate_99_0.stl
+    film_layers:
+      - name: BaseElectrode_BE
+        stl: chip_3d_hyperchip/base_electrode_0_0.stl
+        material: aluminum_be
+      - name: CounterElectrode_Top
+        stl: chip_3d_hyperchip/counter_electrode_21_0.stl
+        material: aluminum_ce
+      - name: CounterElectrode_In_Via
+        stl: chip_3d_hyperchip/counter_electrode_22_0.stl
+        material: aluminum_ce
+      - name: CounterElectrode_On_I1
+        stl: chip_3d_hyperchip/counter_electrode_23_0.stl
+        material: aluminum_ce
+      - name: CounterElectrode_On_Si
+        stl: chip_3d_hyperchip/counter_electrode_24_0.stl
+        material: aluminum_ce
+      - name: GoldPads_On_CE
+        stl: chip_3d_hyperchip/gold_pads_31_0.stl
+        material: gold
+      - name: GoldPads_On_CE_Via
+        stl: chip_3d_hyperchip/gold_pads_35_0.stl
+        material: gold
+      - name: GoldPads_On_CE_I1Si
+        stl: chip_3d_hyperchip/gold_pads_36_0.stl
+        material: gold
+      - name: GoldPads_On_CE_Si
+        stl: chip_3d_hyperchip/gold_pads_37_0.stl
+        material: gold
+      - name: GoldPads_On_I1_BE
+        stl: chip_3d_hyperchip/gold_pads_32_0.stl
+        material: gold
+      - name: GoldPads_On_BE_Direct
+        stl: chip_3d_hyperchip/gold_pads_38_0.stl
+        material: gold
+      - name: GoldPads_On_I1
+        stl: chip_3d_hyperchip/gold_pads_33_0.stl
+        material: gold
+      - name: GoldPads_On_Si
+        stl: chip_3d_hyperchip/gold_pads_34_0.stl
+        material: gold
+    views:
+      - name: full_chip_hyperchip
+        output_image: hyperchip.png
+        distance_mm: 13.5
+        elevation_deg: 55
+        azimuth_deg: 72
+        lens_mm: 50
+        target_offset_mm:
+          - 0.0
+          - 0.0
+          - 0.0
+
+chip_dimensions_mm:
+  width: 5.0
+  length: 5.0
+  thickness: 0.38
+  edge_bevel: 0.015
+  film_z_scale: 3.0
+
+materials:
+  silicon:
+    color:
+      - 0.006
+      - 0.008
+      - 0.012
+    metallic: 0.60
+    roughness: 0.45
+  aluminum_be:
+    color:
+      - 0.45
+      - 0.48
+      - 0.54
+    metallic: 1.0
+    roughness: 0.35
+  sio2:
+    color:
+      - 0.04
+      - 0.14
+      - 0.22
+    metallic: 0.15
+    roughness: 0.20
+  aluminum_ce:
+    color:
+      - 0.62
+      - 0.65
+      - 0.70
+    metallic: 1.0
+    roughness: 0.32
+  gold:
+    color:
+      - 0.95
+      - 0.58
+      - 0.06
+    metallic: 1.0
+    roughness: 0.34
+  copper_floor:
+    color:
+      - 0.08
+      - 0.025
+      - 0.01
+    metallic: 0.65
+    roughness: 0.55
+
+lighting:
+  key_position_mm:
+    - 26.0
+    - 6.0
+    - 10.0
+  key_energy: 0.022
+  key_size_mm: 16.0
+  fill_position_mm:
+    - -24.0
+    - -8.0
+    - 9.0
+  fill_energy: 0.008
+  fill_size_mm: 20.0
+  rim_position_mm:
+    - -8.0
+    - 26.0
+    - 8.0
+  rim_energy: 0.014
+  rim_size_mm: 14.0
+  world_color:
+    - 0.004
+    - 0.005
+    - 0.008
+
+render:
+  samples: 64
+  resolution_x: 1600
+  resolution_y: 1200

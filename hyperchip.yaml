@@ -1,0 +1,54 @@
+chip:
+  name: hyperchip_5x5
+  output_gds: hyperchip-5x5.gds
+  width: 5000
+  height: 5000
+  origin: center
+  thickness: 380
+  material: high_resistivity_silicon
+  dielectric_constant: 11.7
+  geometry_units: '[x_position_microns,y_position_microns,rotation_degrees]'
+
+layers:
+  base_electrode:
+    gds_layer: 0
+    code: BE
+    z_bottom: 0.0
+    z_top: 0.25
+    description: AlMn 0.3% bottom electrode
+  insulator_via:
+    gds_layer: 1
+    code: I1
+    z_bottom: 0.25
+    z_top: 0.5
+    description: Dielectric etch/via window (drawn = open)
+  counter_electrode:
+    gds_layer: 2
+    code: CE
+    z_bottom: 0.5
+    z_top: 0.75
+    description: AlMn 0.3% top electrode
+  gold_pads:
+    gds_layer: 3
+    code: OL
+    z_bottom: 0.75
+    z_top: 1.5
+    description: Thick Au liftoff overlayer
+
+layer_edge_insets:
+  0: 0.0
+  2: 1.0
+  3: 3.0
+
+insulator_policy:
+  clear_whole_chip: true
+  layer: 1
+
+text_layers: [ 0, 2, 3 ]
+
+gds_logos:
+  - { file: hyperchip.gds, position: [ -900, -900 ], width: 2200, apply_edge_insets: false }
+  - { file: hyperchip.gds, position: [  800,  700 ], width: 1000, apply_edge_insets: false }
+  - { file: hyperchip.gds, position: [ 1650, 1500 ], width:  500, apply_edge_insets: false }
+  - { file: hyperchip.gds, position: [ 2080, 1920 ], width:  250, apply_edge_insets: false }
+  - { file: hyperchip.gds, position: [ 2280, 2120 ], width:  125, apply_edge_insets: false }
