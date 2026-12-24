@@ -4,44 +4,33 @@
 
 This repository represents a system of files designed to be replicated freely, to link any given microfabricated device with a permanent global DOI the metadata of which points to the live data on the project, including live physical instances of a design or technology.
 
+## [https://doi.org/10.5281/zenodo.25580876](https://doi.org/10.5281/zenodo.25580876)
+
 ![hyperchip.svg](hyperchip.svg)
 
 ![hyperchip.png](hyperchip.png)
-
-In Miniforge, the first time, to set up, run 
-
-```
-conda create -n gdsf -c conda-forge python=3.12 numpy scipy shapely gdstk pyyaml matplotlib klayout -y
-conda activate gdsf
-pip install gdsfactory segno
-```
-
-
-Once that is set up run 
-
-```
-cd c:\local-web-server\Apache\htdocs\hyperchip
-conda activate gdsf
-python hyperchip.py
-python build_gds.py hyperchip.yaml
-python export_chip_3d.py hyperchip.yaml -o chip_3d_hyperchip
-```
-
-Then in a regular command prompt run 
-
-```
-blender --background --python render_chips_blender.py -- render_hyperchip_blender.yaml
-```
 
 - [hyperchip.json](hyperchip.json)
 - [hyperchip.py](hyperchip.py) 
 - [hyperchip.gds](hyperchip.gds)
 - [hyperchip.svg](hyperchip.svg)
-- [hyperchip.yaml](hyperchip.yaml)
-- [build_gds.py](build_gds.py)
-- [hyperchip-5x5.gds](hyperchip-5x5.gds)
-- [export_chip_3d.py](export_chip_3d.py)
-- [render_chips_blender.py](render_chips_blender.py)
-- [render_hyperchip_blender.yaml](render_hyperchip_blender.yaml)
-- [hyperchip.png](hyperchip.png)
+
+```
+pip install gdsfactory segno pyyaml numpy
+python hyperchip.py
+```
+
+Install Blender if you want to do the 3d renders.
+
+```
+python build_gds.py hyperchip-5x5.yaml
+python export_chip_3d.py hyperchip-5x5.yaml -o chip_3d_hyperchip
+```
+
+Then in a regular command prompt run 
+
+```
+blender --background --python render_chips_blender.py -- render-hyperchip-blender.yaml
+```
+
 
