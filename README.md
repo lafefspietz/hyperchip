@@ -20,10 +20,15 @@ pip install gdsfactory segno pyyaml numpy
 python hyperchip.py
 ```
 
-Install Blender if you want to do the 3d renders.
+To generate the 5x5 mm chip gds with the fractal shown in the 3d render run this:
 
 ```
 python build_gds.py hyperchip-5x5.yaml
+```
+
+Install Blender if you want to do the 3d renders, and then run:
+
+```
 python export_chip_3d.py hyperchip-5x5.yaml -o chip_3d_hyperchip
 ```
 
