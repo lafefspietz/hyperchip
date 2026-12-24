@@ -10,7 +10,7 @@ Microchips as hypertext
 in miniforge, run 
 
 ```
-cd c:\local-web-server\Apache\htdocs\nin-sntj
+cd c:\local-web-server\Apache\htdocs\hyperchip
 conda activate gdsf
 python hyperchip.py
 python build_gds.py hyperchip.yaml
